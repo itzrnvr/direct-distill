@@ -1,0 +1,6 @@
+.lake/
+.tools/
+.scratch/
+__pycache__/
+*.pyc
+KroneckerCurvature.zip

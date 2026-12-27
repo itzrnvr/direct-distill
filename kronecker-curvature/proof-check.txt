@@ -1,0 +1,97 @@
+Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
+Build completed successfully (5751 jobs).
+'Curvature.rearrangeIsometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Curvature.estimator_guarantees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Curvature.factor_estimator_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Curvature.core_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Curvature.discarded_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Curvature.raw_strict_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Curvature.strict_of_sampling_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Curvature.strict_with_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Curvature.weighted_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Curvature.weighted_left_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Curvature.weighted_right_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Curvature.Witness.one_vs_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Curvature.Witness.impossible_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Curvature.Witness.full_support_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Curvature.Witness.impossible_full_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Curvature.Reversal.subspace_reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Curvature.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+Passed 17 axiom checks.
+Audited all 208 named theorems.
+replaying Curvature.Regularization
+replaying Curvature.Reduction
+replaying Curvature.Factored
+replaying Curvature.Kronecker
+replaying Curvature.Dominance
+replaying Curvature.Witness
+replaying Curvature.Population
+replaying Curvature.Basic
+replaying Curvature.FullSupport
+replaying Curvature.Estimator
+replaying Curvature.Truncation
+replaying Curvature.SmallCore
+replaying Curvature.Subspace
+replaying Curvature.Weighting
+replaying Curvature.Spectral
+replaying Curvature.Strict
+replaying Curvature.Projection
+replaying Curvature.Reversal
+replaying Curvature.Sharpness
+replaying Curvature
+All project modules passed kernel replay.
+Python 3.13.3 NumPy 2.5.4
+test_all_zero_samples (test_estimator.EdgeCaseTests.test_all_zero_samples) ... ok
+test_single_sample_q2_is_exact_truncation (test_estimator.EdgeCaseTests.test_single_sample_q2_is_exact_truncation) ... ok
+test_seeded_psd_nonsquare_samples_for_several_q (test_estimator.RandomTests.test_seeded_psd_nonsquare_samples_for_several_q) ... ok
+test_rejects_condition_limit_at_most_one (test_estimator.ValidationTests.test_rejects_condition_limit_at_most_one) ... ok
+test_rejects_negative_eigenvalues (test_estimator.ValidationTests.test_rejects_negative_eigenvalues) ... ok
+test_rejects_no_samples (test_estimator.ValidationTests.test_rejects_no_samples) ... ok
+test_rejects_nonfinite_inputs (test_estimator.ValidationTests.test_rejects_nonfinite_inputs) ... ok
+test_rejects_nonpositive_prior (test_estimator.ValidationTests.test_rejects_nonpositive_prior) ... ok
+test_rejects_nonsymmetric_inputs (test_estimator.ValidationTests.test_rejects_nonsymmetric_inputs) ... ok
+test_rejects_q_outside_valid_range (test_estimator.ValidationTests.test_rejects_q_outside_valid_range) ... ok
+test_rejects_unequal_sample_counts (test_estimator.ValidationTests.test_rejects_unequal_sample_counts) ... ok
+test_diagonal_q2_raw_rayleigh_is_negative_and_estimate_is_positive (test_estimator.WitnessTests.test_diagonal_q2_raw_rayleigh_is_negative_and_estimate_is_positive) ... ok
+test_pq_witness (test_estimator.WitnessTests.test_pq_witness) ... ok
+test_cannot_certify_and_validation (test_weighted.WeightedTests.test_cannot_certify_and_validation) ... ok
+test_isotropic_and_zero (test_weighted.WeightedTests.test_isotropic_and_zero) ... ok
+test_nondiagonal_witness (test_weighted.WeightedTests.test_nondiagonal_witness) ... ok
+test_reversal_with_strict_gaps (test_weighted.WeightedTests.test_reversal_with_strict_gaps) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.068s
+
+OK
+q=1  tail=0.25  shift=0.25  squared errors  estimate=0.208333333  separate=0.0625
+q=2  tail=3.37646344e-36  shift=0.0833333333  squared errors  estimate=0.0416666667  separate=0.0625
+Population           squared row lengths [0.75 0.64]   leading axis 1
+Separable            squared row lengths [0.375 0.32 ]   leading axis 1
+Two terms + shift    squared row lengths [0.58333333 0.64      ]   leading axis 2
+Series terms 144   remainder bound 9.97e-13
+seed=20261227
+cases=100
+basis_actions=1600
+random_w=1000
+zero_factors=160
+repeated_factors=140
+checks=2300
+failures=0
+fail_tail=0
+fail_energy=0
+fail_lower=0
+fail_upper=0
+fail_condition=0
+worst_tail_abs=1.2212846710419112e-13
+worst_tail_rel=3.335930417026936e-15
+worst_energy_abs=5.8207660913467407e-11
+worst_energy_rel=1.4763743245478657e-15
+worst_lower_violation_abs=0
+worst_lower_violation_rel=0
+worst_upper_violation_abs=0
+worst_upper_violation_rel=0
+worst_condition_ratio=100.00000000000001
+worst_condition_violation_abs=1.4210854715202004e-14
+worst_condition_violation_rel=1.9737298215558337e-16
+exit_code=0
