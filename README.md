@@ -15,6 +15,7 @@ compiles under Lean `4.16.0` / Mathlib `v4.16.0` with zero `sorry`, zero `admit`
 | `joint-lowrank` | Simultaneous closed-form low-rank decomposition of coupled bilinear-nonlinear operators | [PROBLEM.md](joint-lowrank/PROBLEM.md) | [DERIVATION.md](joint-lowrank/DERIVATION.md) | [JointLowRank.lean](joint-lowrank/JointLowRank.lean) |
 | `kronecker-curvature` | Non-separable Kronecker-sum curvature estimation under sample starvation | [PROBLEM.md](kronecker-curvature/PROBLEM.md) | [DERIVATIONS.md](kronecker-curvature/DERIVATIONS.md) | [Curvature.lean](kronecker-curvature/Curvature.lean) |
 | `smooth-table` | Decoupled low-rank + `C⁰`/`C¹`-smooth collision-safe local-rule lookup | [PROBLEM.md](smooth-table/PROBLEM.md) | [DERIVATION.md](smooth-table/DERIVATION.md) | [SmoothTable.lean](smooth-table/SmoothTable.lean) |
+| `sparse-decomposition` | Exact argmax preservation by a fixed core plus a `k`-sparse nearest-address table: counting barrier, optimal covering radius, factored and multi-stage tables | [PROBLEM.md](sparse-decomposition/PROBLEM.md) | [DERIVATION.md](sparse-decomposition/DERIVATION.md) | [ExactDecomposition.lean](sparse-decomposition/ExactDecomposition.lean) |
 
 ## Mismatch Fixes for Modern 0.8B SwiGLU / Hybrid Transformers
 
