@@ -34,7 +34,7 @@ zero coherence forces N ≤ d (`orthogonal_ceiling`).
 
 ### 2.1 One step
 
-(Φᵀy)_i = z_i + Σ_{j≠i} g_ij z_j. Let z_m be the smallest active entry and L = Σ_{i≠m}|z_i|.
+(Φᵀy)\_i = z_i + Σ_{j≠i} g_ij z_j. Let z_m be the smallest active entry and L = Σ_{i≠m}|z_i|.
 
 * If 2μL < (1−μ)|z_m|, the threshold τ = μ‖z‖₁ isolates the support, for every frame (`oneStep_success`).
 * If the cross-talk is aligned (it all opposes z_m and piles up on one inactive coordinate), some threshold works

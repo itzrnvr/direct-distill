@@ -27,7 +27,7 @@ Consider compressing K target linear operators W_1, ..., W_K ∈ ℝ^(m×n) (or 
 
        μ(Φ) ≥ sqrt((N - d) / (d (N - 1))).
 
-2. **1-Step Support Recovery vs. Multi-Step Iterative Cancellation ("Peeling" Loud Signals):** Let y = Φ z with ||z||_0 ≤ s, support S* = supp(z), sorted magnitudes |z_{i_1}| ≥ ... ≥ |z_{i_s}| > 0, and coherence μ = μ(Φ).
+2. **1-Step Support Recovery vs. Multi-Step Iterative Cancellation ("Peeling" Loud Signals):** Let y = Φ z with ||z||\_0 ≤ s, support S* = supp(z), sorted magnitudes |z_{i_1}| ≥ ... ≥ |z_{i_s}| > 0, and coherence μ = μ(Φ).
    - Prove the exact 1-step thresholding failure condition whenever |z_{i_s}| ≤ μ ∑_{r=1}^{s-1} |z_{i_r}| (loud components drown out the tail).
    - Prove the **Exact s-Step Iterative Peeling / Cancellation Theorem**: Under the dynamic-range-independent condition (2s - 1) μ(Φ) < 1 (or exact greedy dominance |z_{i_t}| > (μ / (1 - (s - t) μ)) ∑_{r > t} |z_{i_r}|), each step identifies the largest remaining active coordinate i_t, subtracts its exact contribution from the residual r^(t) = y - Φ_{S_t} ẑ_{S_t}, and after at most s iterations recovers ALL s coordinates — including arbitrarily small tail entries |z_{i_s}| ≪ μ |z_{i_1}| — with EXACT ZERO ERROR.
 
