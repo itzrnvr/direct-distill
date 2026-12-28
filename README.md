@@ -16,6 +16,7 @@ compiles under Lean `4.16.0` / Mathlib `v4.16.0` with zero `sorry`, zero `admit`
 | `kronecker-curvature` | Non-separable Kronecker-sum curvature estimation under sample starvation | [PROBLEM.md](kronecker-curvature/PROBLEM.md) | [DERIVATIONS.md](kronecker-curvature/DERIVATIONS.md) | [Curvature.lean](kronecker-curvature/Curvature.lean) |
 | `smooth-table` | Decoupled low-rank + `C⁰`/`C¹`-smooth collision-safe local-rule lookup | [PROBLEM.md](smooth-table/PROBLEM.md) | [DERIVATION.md](smooth-table/DERIVATION.md) | [SmoothTable.lean](smooth-table/SmoothTable.lean) |
 | `sparse-decomposition` | Exact argmax preservation by a fixed core plus a `k`-sparse nearest-address table: counting barrier, optimal covering radius, factored and multi-stage tables | [PROBLEM.md](sparse-decomposition/PROBLEM.md) | [DERIVATION.md](sparse-decomposition/DERIVATION.md) | [ExactDecomposition.lean](sparse-decomposition/ExactDecomposition.lean) |
+| `superposition-packing` | Packing `N ≫ d` directions or `K` operators into one matrix with exact iterative cancellation: Welch bound, `s`-round recovery, noise stability, the dense-operator limit, and exact capacity | [PROBLEM.md](superposition-packing/PROBLEM.md) | [DERIVATION.md](superposition-packing/DERIVATION.md) | [Superposition.lean](superposition-packing/Superposition.lean) |
 
 ## Mismatch Fixes for Modern 0.8B SwiGLU / Hybrid Transformers
 
